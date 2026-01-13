@@ -2,4 +2,4 @@
 Desarrollo de aplicaciones móviles
 Axel Yahel Flores Ortiz
 UP240032
-Correo
+up240032@alumnos.upa.edu.mx
